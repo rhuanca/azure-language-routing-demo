@@ -1,0 +1,152 @@
+{
+  "projectFileVersion": "2023-04-01",
+  "stringIndexType": "Utf16CodeUnit",
+  "metadata": {
+    "projectKind": "Conversation",
+    "settings": {},
+    "projectName": "placeholder",
+    "multilingual": false,
+    "language": "en-us",
+    "description": ""
+  },
+  "assets": {
+    "projectKind": "Conversation",
+    "intents": [
+      { "category": "None" },
+      { "category": "OrderStatus" },
+      { "category": "OrderCancellation" },
+      { "category": "OrderRefund" }
+    ],
+    "entities": [
+      {
+        "category": "OrderId",
+        "compositionSetting": "combineComponents",
+        "prebuilts": [
+          { "category": "Quantity.Number" }
+        ]
+      }
+    ],
+    "utterances": [
+      {
+        "text": "what is the status of order 12345678",
+        "language": "en-us",
+        "intent": "OrderStatus",
+        "entities": [{ "category": "OrderId", "offset": 28, "length": 8 }]
+      },
+      {
+        "text": "where is my order 55556666",
+        "language": "en-us",
+        "intent": "OrderStatus",
+        "entities": [{ "category": "OrderId", "offset": 18, "length": 8 }]
+      },
+      {
+        "text": "has order 88889999 shipped",
+        "language": "en-us",
+        "intent": "OrderStatus",
+        "entities": [{ "category": "OrderId", "offset": 10, "length": 8 }]
+      },
+      {
+        "text": "track order 11112222",
+        "language": "en-us",
+        "intent": "OrderStatus",
+        "entities": [{ "category": "OrderId", "offset": 12, "length": 8 }]
+      },
+      {
+        "text": "shipping status for 44445555",
+        "language": "en-us",
+        "intent": "OrderStatus",
+        "entities": [{ "category": "OrderId", "offset": 20, "length": 8 }]
+      },
+      {
+        "text": "cancel order 12345678",
+        "language": "en-us",
+        "intent": "OrderCancellation",
+        "entities": [{ "category": "OrderId", "offset": 13, "length": 8 }]
+      },
+      {
+        "text": "I want to cancel 99998888",
+        "language": "en-us",
+        "intent": "OrderCancellation",
+        "entities": [{ "category": "OrderId", "offset": 17, "length": 8 }]
+      },
+      {
+        "text": "please stop order 77776666",
+        "language": "en-us",
+        "intent": "OrderCancellation",
+        "entities": [{ "category": "OrderId", "offset": 18, "length": 8 }]
+      },
+      {
+        "text": "undo order 33334444",
+        "language": "en-us",
+        "intent": "OrderCancellation",
+        "entities": [{ "category": "OrderId", "offset": 11, "length": 8 }]
+      },
+      {
+        "text": "can you cancel 22221111",
+        "language": "en-us",
+        "intent": "OrderCancellation",
+        "entities": [{ "category": "OrderId", "offset": 15, "length": 8 }]
+      },
+      {
+        "text": "I want a refund for order 12345678",
+        "language": "en-us",
+        "intent": "OrderRefund",
+        "entities": [{ "category": "OrderId", "offset": 26, "length": 8 }]
+      },
+      {
+        "text": "refund order 55554444",
+        "language": "en-us",
+        "intent": "OrderRefund",
+        "entities": [{ "category": "OrderId", "offset": 13, "length": 8 }]
+      },
+      {
+        "text": "can I get my money back for 66667777",
+        "language": "en-us",
+        "intent": "OrderRefund",
+        "entities": [{ "category": "OrderId", "offset": 28, "length": 8 }]
+      },
+      {
+        "text": "when will I be refunded for 88881111",
+        "language": "en-us",
+        "intent": "OrderRefund",
+        "entities": [{ "category": "OrderId", "offset": 28, "length": 8 }]
+      },
+      {
+        "text": "process refund for 99990000",
+        "language": "en-us",
+        "intent": "OrderRefund",
+        "entities": [{ "category": "OrderId", "offset": 19, "length": 8 }]
+      },
+      {
+        "text": "tell me a joke",
+        "language": "en-us",
+        "intent": "None",
+        "entities": []
+      },
+      {
+        "text": "what is the weather today",
+        "language": "en-us",
+        "intent": "None",
+        "entities": []
+      },
+      {
+        "text": "hello how are you",
+        "language": "en-us",
+        "intent": "None",
+        "entities": []
+      },
+      {
+        "text": "recommend a good restaurant",
+        "language": "en-us",
+        "intent": "None",
+        "entities": []
+      },
+      {
+        "text": "play some music",
+        "language": "en-us",
+        "intent": "None",
+        "entities": []
+      }
+    ]
+  }
+}
