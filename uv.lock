@@ -257,6 +257,33 @@ wheels = [
 ]
 
 [[package]]
+name = "azure-ai-language-conversations"
+version = "1.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "azure-core" },
+    { name = "isodate" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/bd/ce/f6f8b57a1dcde19465c395734ce9b9ac35f560e4383c9bbcee3011b475d7/azure-ai-language-conversations-1.1.0.zip", hash = "sha256:d3b996bd7134da32db8ade1d5371fac7143b968572ed4c0fa62768d7494b831f", size = 186242, upload-time = "2023-06-14T00:40:03.145Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/63/cb/205b421614d23e90df92eb9aceae7584ff5ebbb9866589a01e8b9a78e444/azure_ai_language_conversations-1.1.0-py3-none-any.whl", hash = "sha256:b96797bbc46f8a03fd5807d225b765d474b67a271727ee2bd6387a450e383c2b", size = 121979, upload-time = "2023-06-14T00:40:05.716Z" },
+]
+
+[[package]]
+name = "azure-ai-language-questionanswering"
+version = "1.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "azure-core" },
+    { name = "isodate" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/88/b5/abd1acfaba2b60cb437ba3c9c888c6f98e2eb99b8e9c8376a882120e2945/azure-ai-language-questionanswering-1.1.0.zip", hash = "sha256:3d53c9d2d76c6ddf251a7527602888d41b82ee80edfd2062f4277f885ae9fb48", size = 180256, upload-time = "2022-10-13T22:24:11.616Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/06/52/3dcca8e45d9b7e5ffeba0b47690e9d0166228fc6f8c856439110ded9dff5/azure_ai_language_questionanswering-1.1.0-py3-none-any.whl", hash = "sha256:c7c3aab949673a4b2a639da8c73e82448d73d311c8d624150d62133a330e0b59", size = 113098, upload-time = "2022-10-13T22:24:08.956Z" },
+]
+
+[[package]]
 name = "azure-ai-projects"
 version = "2.0.1"
 source = { registry = "https://pypi.org/simple" }
@@ -307,11 +334,19 @@ name = "azure-language-test"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "azure-ai-language-conversations" },
+    { name = "azure-ai-language-questionanswering" },
+    { name = "python-dotenv" },
     { name = "semantic-kernel" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "semantic-kernel" }]
+requires-dist = [
+    { name = "azure-ai-language-conversations" },
+    { name = "azure-ai-language-questionanswering" },
+    { name = "python-dotenv" },
+    { name = "semantic-kernel" },
+]
 
 [[package]]
 name = "azure-storage-blob"

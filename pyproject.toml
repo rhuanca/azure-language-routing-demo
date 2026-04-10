@@ -5,4 +5,7 @@ description = "Minimal CLI chat app to test Azure AI Language routing via Semant
 requires-python = ">=3.11"
 dependencies = [
     "semantic-kernel",
+    "azure-ai-language-conversations",
+    "azure-ai-language-questionanswering",
+    "python-dotenv",
 ]
