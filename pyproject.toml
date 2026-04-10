@@ -1,0 +1,8 @@
+[project]
+name = "azure-language-test"
+version = "0.1.0"
+description = "Minimal CLI chat app to test Azure AI Language routing via Semantic Kernel"
+requires-python = ">=3.11"
+dependencies = [
+    "semantic-kernel",
+]
