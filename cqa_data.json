@@ -1,0 +1,43 @@
+{
+  "assets": {
+    "synonyms": [],
+    "qnas": [
+      {
+        "id": "1",
+        "answer": "Our return policy allows returns within 30 days of purchase. Items must be unopened and unused for a full refund.",
+        "questions": [
+          "What is your return policy?",
+          "Return policy",
+          "Can I return a product?"
+        ]
+      },
+      {
+        "id": "2",
+        "answer": "Standard shipping takes 5-7 business days. Express shipping takes 1-2 business days for an additional fee.",
+        "questions": [
+          "What are your shipping options?",
+          "How long does shipping take?",
+          "Shipping policy"
+        ]
+      },
+      {
+        "id": "3",
+        "answer": "You can contact our support team via email at support@example.com or call us at 1-800-555-0100, Monday through Friday 9am-5pm.",
+        "questions": [
+          "How do I contact support?",
+          "Customer support",
+          "What is your phone number?"
+        ]
+      },
+      {
+        "id": "4",
+        "answer": "We accept Visa, Mastercard, American Express, and PayPal.",
+        "questions": [
+          "What payment methods do you accept?",
+          "Payment options",
+          "Can I pay with PayPal?"
+        ]
+      }
+    ]
+  }
+}

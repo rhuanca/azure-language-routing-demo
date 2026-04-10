@@ -2,6 +2,8 @@ import asyncio
 import os
 import sys
 
+from azure.ai.language.questionanswering import QuestionAnsweringClient
+from azure.core.credentials import AzureKeyCredential
 from dotenv import load_dotenv
 from semantic_kernel import Kernel
 
@@ -29,6 +31,8 @@ async def main():
         sys.exit(1)
 
     kernel = Kernel()
+    credential = AzureKeyCredential(LANGUAGE_KEY)
+    cqa_client = QuestionAnsweringClient(LANGUAGE_ENDPOINT, credential)
 
     print("Config loaded:")
     print(f"  Endpoint:       {LANGUAGE_ENDPOINT}")
@@ -37,7 +41,33 @@ async def main():
     print(f"  CQA project:    {CQA_PROJECT_NAME} / {CQA_DEPLOYMENT_NAME}")
     print(f"  CQA threshold:  {CQA_CONFIDENCE_THRESHOLD}")
     print()
-    print("Ready. (routing not yet implemented)")
+    print("Ready. Type 'quit' to exit.\n")
+
+    while True:
+        user_input = input("You: ").strip()
+        if not user_input or user_input.lower() == "quit":
+            break
+
+        # Try CQA first
+        answer, confidence = query_cqa(cqa_client, user_input)
+        if confidence >= CQA_CONFIDENCE_THRESHOLD:
+            print(f"[ROUTE] CQA (confidence: {confidence:.2f})")
+            print(f"Bot: {answer}\n")
+        else:
+            print(f"[ROUTE] Fallback (CQA confidence: {confidence:.2f})")
+            print("Bot: [MOCK] I can only help with orders and FAQs.\n")
+
+
+def query_cqa(client: QuestionAnsweringClient, question: str) -> tuple[str, float]:
+    response = client.get_answers(
+        question=question,
+        project_name=CQA_PROJECT_NAME,
+        deployment_name=CQA_DEPLOYMENT_NAME,
+    )
+    if response.answers:
+        top = response.answers[0]
+        return top.answer, top.confidence
+    return "", 0.0
 
 
 if __name__ == "__main__":
