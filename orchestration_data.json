@@ -1,0 +1,37 @@
+{
+  "projectFileVersion": "2023-04-01",
+  "stringIndexType": "Utf16CodeUnit",
+  "metadata": {
+    "projectKind": "Orchestration",
+    "settings": {},
+    "projectName": "placeholder",
+    "multilingual": false,
+    "language": "en-us",
+    "description": ""
+  },
+  "assets": {
+    "projectKind": "Orchestration",
+    "intents": [
+      {
+        "category": "CLU",
+        "orchestration": {
+          "targetProjectKind": "Conversation",
+          "conversationOrchestration": {
+            "projectName": "<clu-project>",
+            "deploymentName": "<clu-deployment>"
+          }
+        }
+      },
+      {
+        "category": "CQA",
+        "orchestration": {
+          "targetProjectKind": "QuestionAnswering",
+          "questionAnsweringOrchestration": {
+            "projectName": "<cqa-project>"
+          }
+        }
+      }
+    ],
+    "utterances": []
+  }
+}
